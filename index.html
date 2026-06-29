@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Jogo de Números - Miguel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Tela Inicial -->
+        <div id="menu-screen" class="screen active">
+            <h1 class="title">🎮 Vamos Aprender!</h1>
+            <div class="menu-buttons">
+                <button class="menu-btn" onclick="startGame('count')">
+                    🐻 Contar
+                </button>
+                <button class="menu-btn" onclick="startGame('recognize')">
+                    🔢 Números
+                </button>
+                <button class="menu-btn" onclick="startGame('sum')">
+                    ➕ Somar
+                </button>
+            </div>
+        </div>
+
+        <!-- Jogo: Contar Objetos -->
+        <div id="count-screen" class="screen">
+            <div class="game-header">
+                <button class="back-btn" onclick="backToMenu()">⬅️ Voltar</button>
+                <div class="score">⭐ <span id="count-score">0</span></div>
+            </div>
+            <h2 class="question" id="count-question">Conte os animais!</h2>
+            <div class="object-name" id="count-object-name"></div>
+            <div class="objects-container" id="objects-container"></div>
+            <div class="answers-container" id="count-answers"></div>
+        </div>
+
+        <!-- Jogo: Reconhecer Números -->
+        <div id="recognize-screen" class="screen">
+            <div class="game-header">
+                <button class="back-btn" onclick="backToMenu()">⬅️ Voltar</button>
+                <div class="score">⭐ <span id="recognize-score">0</span></div>
+            </div>
+            <h2 class="question">Qual é este número?</h2>
+            <div class="big-number" id="big-number"></div>
+            <div class="answers-container" id="recognize-answers"></div>
+        </div>
+
+        <!-- Jogo: Somas -->
+        <div id="sum-screen" class="screen">
+            <div class="game-header">
+                <button class="back-btn" onclick="backToMenu()">⬅️ Voltar</button>
+                <div class="score">⭐ <span id="sum-score">0</span></div>
+            </div>
+            <h2 class="question">Quanto é?</h2>
+            <div class="object-name" id="sum-object-name"></div>
+            <div class="sum-visual" id="sum-visual"></div>
+            <div class="sum-equation" id="sum-equation"></div>
+            <div class="answers-container" id="sum-answers"></div>
+        </div>
+
+        <!-- Feedback de Acerto -->
+        <div id="feedback" class="feedback"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
