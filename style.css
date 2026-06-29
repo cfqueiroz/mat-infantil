@@ -152,11 +152,11 @@ body {
 
 /* Número Grande */
 .big-number {
-    font-size: 10rem;
+    font-size: 8rem;
     color: white;
     text-align: center;
     font-weight: bold;
-    margin: 40px 0;
+    margin: 20px 0;
     text-shadow: 4px 4px 8px rgba(0,0,0,0.3);
     animation: pulse 2s infinite;
 }
@@ -312,7 +312,7 @@ body {
     }
 
     .big-number {
-        font-size: 8rem;
+        font-size: 6rem;
     }
 
     .object {
